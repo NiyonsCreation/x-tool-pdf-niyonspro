@@ -1,0 +1,2 @@
+import AnimatedBrandLogo from './AnimatedBrandLogo';import {useApp} from '../context/AppContext';import {Link} from 'react-router-dom';
+export default function Footer(){const {t}=useApp();return <footer className="footer"><div className="container footer-inner"><div><AnimatedBrandLogo/><p>{t('footer.tagline')}</p></div><div className="footer-links"><Link to="/about">About</Link><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link><Link to="/contact">Contact</Link></div><small>© {new Date().getFullYear()} NiyonsPro. {t('footer.rights')}</small></div></footer>}

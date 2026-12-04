@@ -1,0 +1,7 @@
+{
+ "nav.home":"Home","nav.pdf":"PDF Tools","nav.image":"Image Tools","nav.popular":"Popular","nav.ai":"AI Assistant","nav.about":"About","nav.contact":"Contact","nav.dashboard":"Dashboard","nav.settings":"Settings",
+ "hero.eyebrow":"Make everyday work simpler","hero.title":"All your PDF & image tools in one place","hero.subtitle":"Process documents quickly and easily. Supported tools run directly in your browser.","hero.cta":"Start using tools","hero.secondary":"Explore all tools",
+ "search":"Search for a tool…","pdf.title":"PDF Tools","image.title":"Image Tools","popular":"Popular","new":"New","open":"Open",
+ "features.title":"Why X Tool PDF?","features.local":"Browser-based processing","features.localDesc":"For supported tools, files are processed on your device.","features.private":"Privacy first","features.privateDesc":"Files are not automatically stored permanently.","features.simple":"Easy to use","features.simpleDesc":"Finish tasks in fewer steps with a clean interface.",
+ "upload":"Choose files or drop them here","process":"Process","download":"Download","remove":"Remove","close":"Close","quality":"Quality","width":"Width (px)","height":"Height (px)","pages":"Page numbers (e.g. 1,3-5)","loading":"Processing…","success":"Completed successfully","error":"Something went wrong","noFile":"Please select a file first","unsupported":"This tool is not implemented yet.","ai.placeholder":"Ask about PDF or image tools…","ai.send":"Send","footer.tagline":"Your smart work companion","footer.rights":"All rights reserved."
+}

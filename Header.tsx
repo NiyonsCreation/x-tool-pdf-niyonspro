@@ -1,0 +1,9 @@
+import {useEffect,useState} from 'react';import {Link,useLocation} from 'react-router-dom';import {Menu,X,Sun,Moon,Languages} from 'lucide-react';import AnimatedBrandLogo from './AnimatedBrandLogo';import {useApp} from '../context/AppContext';
+export default function Header(){const {lang,setLang,theme,setTheme,t}=useApp();const [open,setOpen]=useState(false);const loc=useLocation();
+ useEffect(()=>setOpen(false),[loc.pathname]);useEffect(()=>{const fn=(e:KeyboardEvent)=>e.key==='Escape'&&setOpen(false);window.addEventListener('keydown',fn);return()=>window.removeEventListener('keydown',fn)},[]);
+ const links=[['/',t('nav.home')],['/#pdf',t('nav.pdf')],['/#image',t('nav.image')],['/ai',t('nav.ai')],['/about',t('nav.about')],['/contact',t('nav.contact')],['/dashboard',t('nav.dashboard')]];
+ const controls=<><button className="icon-btn" onClick={()=>setLang(lang==='bn'?'en':'bn')} title="Language"><Languages size={17}/>{lang==='bn'?'EN':'বাংলা'}</button><button className="icon-btn" onClick={()=>setTheme(theme==='dark'?'light':'dark')} title="Theme">{theme==='dark'?<Sun size={17}/>:<Moon size={17}/>}</button></>;
+ return <header className="header"><div className="container nav-wrap"><AnimatedBrandLogo/><nav className="desktop-nav">{links.map(([href,label])=><Link key={href} to={href}>{label}</Link>)}</nav><div className="nav-controls desktop-controls">{controls}</div><button className="menu-toggle" onClick={()=>setOpen(true)} aria-label="Open menu"><Menu/></button></div>
+ {open&&<div className="drawer-backdrop" onMouseDown={e=>e.target===e.currentTarget&&setOpen(false)}><aside className="drawer"><div className="drawer-top"><AnimatedBrandLogo/><button className="icon-btn" onClick={()=>setOpen(false)}><X/></button></div>{links.map(([href,label])=><Link className="drawer-link" key={href} to={href}>{label}</Link>)}<div className="drawer-controls">{controls}</div></aside></div>}
+ </header>
+}
